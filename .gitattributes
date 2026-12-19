@@ -1,0 +1,5 @@
+* text=auto
+# scripts are compared byte for byte, never convert line endings
+samples/** -text linguist-generated
+output/** -text linguist-generated
+samples/original/** -text linguist-generated=false
